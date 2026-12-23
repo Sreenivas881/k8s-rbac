@@ -7,8 +7,6 @@ data:
       - system:nodes
       username: system:node:{{EC2PrivateDNSName}}
   mapUsers: |
-    - groups:
-      - roboshop-pod-reader
       userarn: arn:aws:iam::502244072957:user/sreeni
       username: sreeni
 kind: ConfigMap
@@ -16,5 +14,6 @@ metadata:
   creationTimestamp: "2026-12-13T12:06:29Z"
   name: aws-auth
   namespace: kube-system
-  uid: 627a6609-177c-473c-b645-f3752c58a898
+  uid: 627a6609-177c-473c-b645-f3752c58a898 
+
  
