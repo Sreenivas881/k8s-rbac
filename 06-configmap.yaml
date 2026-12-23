@@ -6,9 +6,9 @@ data:
       - system:bootstrappers
       - system:nodes
       username: system:node:{{EC2PrivateDNSName}}
-  mapUsers: |
-    - userarn: arn:aws:iam::502244072957:user/sreeni
-      username: sreeni
+  # mapUsers: |
+  #   - userarn: arn:aws:iam::502244072957:user/sreeni
+  #     username: sreeni
 kind: ConfigMap
 metadata:
   creationTimestamp: "2026-12-13T12:06:29Z"

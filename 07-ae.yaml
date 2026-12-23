@@ -9,9 +9,13 @@ metadata:
 
 accessConfig:
   bootstrapClusterCreatorAdminPermissions: false # default is true
-  authenticationMode: API_AND_CONFIG_MAP
+  authenticationMode: API_AND_CONFIG_MAP # aws_auth and API
   accessEntries:
-    # IAM Role
+    # # IAM Role
+    # - principalARN: arn:aws:iam::502244072957:role/roboshop-junior
+    #   type: STANDARD # optional Type
+    #   kubernetesGroups: # optional Kubernetes groups
+    #     - roboshop-junior # groups can used to give permissions via RBAC
     - principalARN: arn:aws:iam::502244072957:role/roboshop-junior
       type: STANDARD # optional Type
       kubernetesGroups: # optional Kubernetes groups
