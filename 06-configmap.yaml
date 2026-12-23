@@ -7,7 +7,7 @@ data:
       - system:nodes
       username: system:node:{{EC2PrivateDNSName}}
   mapUsers: |
-      userarn: arn:aws:iam::502244072957:user/sreeni
+    - userarn: arn:aws:iam::502244072957:user/sreeni
       username: sreeni
 kind: ConfigMap
 metadata:
